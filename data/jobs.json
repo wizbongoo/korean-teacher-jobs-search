@@ -1,5 +1,20 @@
 [
   {
+    "id": "kteacher_35612",
+    "source": "국립국어원",
+    "title": "한화서울학교 교사 채용 공고",
+    "organization": "한화서울학교",
+    "location": "서울",
+    "grade": "무관/미지정",
+    "deadline": "2026-12-31",
+    "url": "https://kteacher.korean.go.kr/certif/jobsearch/35612",
+    "is_closed": false,
+    "created_at": "2026-12-02",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
     "id": "kteacher_35609",
     "source": "국립국어원",
     "title": "2027년도 계양구가족센터 한국어교육 강사 채용 공고",
@@ -115,6 +130,21 @@
     "url": "https://kteacher.korean.go.kr/certif/jobsearch/35492",
     "is_closed": false,
     "created_at": "2026-11-12",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "kleocean_884",
+    "source": "한국어교육바다",
+    "title": "한화서울학교 한국학 교사 채용 | 한화서울학교 교사 채용 공고",
+    "organization": "한화서울학교",
+    "location": "서울",
+    "grade": "자격소지자",
+    "deadline": "상시채용",
+    "url": "https://kleocean.com/?kboard_content_redirect=884",
+    "is_closed": false,
+    "created_at": "2026-12-02",
     "status": "pending",
     "kboard_uid": null,
     "reviewed_at": null
@@ -370,21 +400,6 @@
     "url": "https://kleocean.com/?kboard_content_redirect=854",
     "is_closed": false,
     "created_at": "2026-11-24",
-    "status": "pending",
-    "kboard_uid": null,
-    "reviewed_at": null
-  },
-  {
-    "id": "kleocean_848",
-    "source": "한국어교육바다",
-    "title": "PAGODA 한국어 온·오프라인 기업 출강 강사 구인",
-    "organization": "한국어 교육기관",
-    "location": "전국/기타",
-    "grade": "무관/미지정",
-    "deadline": "상시채용",
-    "url": "https://kleocean.com/?kboard_content_redirect=848",
-    "is_closed": false,
-    "created_at": "2026-11-20",
     "status": "pending",
     "kboard_uid": null,
     "reviewed_at": null
@@ -699,7 +714,7 @@
     "deadline": "상시채용",
     "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=170312&cpage=1&rows=10&condition=&keyword=한국어&area=&area_detail=&search_year=&search_month=&search_recruit_stat=",
     "is_closed": false,
-    "created_at": "2026-12-01",
+    "created_at": "2026-12-02",
     "status": "pending",
     "kboard_uid": null,
     "reviewed_at": null
@@ -750,21 +765,6 @@
     "reviewed_at": null
   },
   {
-    "id": "danuri_165525",
-    "source": "다누리",
-    "title": "[채용공고]부산진구다문화가족지원센터 이중언어 학습지원 이중언어강사(베트남어, 중국어, 일본어) 채용 연장(2차) 공고",
-    "organization": "부산진구다문화가족지원센터",
-    "location": "해외",
-    "grade": "무관/미지정",
-    "deadline": "2026-12-11",
-    "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=165525&cpage=1&rows=20&condition=&keyword=&area=&area_detail=&search_year=&search_month=&search_recruit_stat=02",
-    "is_closed": false,
-    "created_at": "2026-02-27",
-    "status": "pending",
-    "kboard_uid": null,
-    "reviewed_at": null
-  },
-  {
     "id": "worknet_K131512611250003",
     "source": "워크넷",
     "title": "통영시가족센터한국어교육강사",
@@ -775,6 +775,36 @@
     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K131512611250003",
     "is_closed": false,
     "created_at": "2026-11-25",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "kleocean_848",
+    "source": "한국어교육바다",
+    "title": "PAGODA 한국어 온·오프라인 기업 출강 강사 구인",
+    "organization": "한국어 교육기관",
+    "location": "전국/기타",
+    "grade": "무관/미지정",
+    "deadline": "상시채용",
+    "url": "https://kleocean.com/?kboard_content_redirect=848",
+    "is_closed": false,
+    "created_at": "2026-11-20",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "danuri_165525",
+    "source": "다누리",
+    "title": "[채용공고]부산진구다문화가족지원센터 이중언어 학습지원 이중언어강사(베트남어, 중국어, 일본어) 채용 연장(2차) 공고",
+    "organization": "부산진구다문화가족지원센터",
+    "location": "해외",
+    "grade": "무관/미지정",
+    "deadline": "2026-12-11",
+    "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=165525&cpage=1&rows=20&condition=&keyword=&area=&area_detail=&search_year=&search_month=&search_recruit_stat=02",
+    "is_closed": false,
+    "created_at": "2026-02-27",
     "status": "pending",
     "kboard_uid": null,
     "reviewed_at": null
