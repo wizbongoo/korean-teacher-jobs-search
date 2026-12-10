@@ -1,5 +1,20 @@
 [
   {
+    "id": "kteacher_35786",
+    "source": "국립국어원",
+    "title": "APIS 한국어과 교원 채용 공고",
+    "organization": "Asia Pacific International School",
+    "location": "전국/기타",
+    "grade": "무관/미지정",
+    "deadline": "2027-01-08",
+    "url": "https://kteacher.korean.go.kr/certif/jobsearch/35786",
+    "is_closed": false,
+    "created_at": "2026-12-10",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
     "id": "kteacher_35664",
     "source": "국립국어원",
     "title": "까리따스 이주민 초월센터 한국어 교실 강사 채용 공고",
@@ -714,7 +729,22 @@
     "deadline": "상시채용",
     "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=170312&cpage=1&rows=10&condition=&keyword=한국어&area=&area_detail=&search_year=&search_month=&search_recruit_stat=",
     "is_closed": false,
-    "created_at": "2026-12-09",
+    "created_at": "2026-12-10",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "danuri_170492",
+    "source": "다누리",
+    "title": "공고 제2026-18-2호 강동구가족센터 직원 채용 연장 공고(언어발달지도사 육아대체인력)",
+    "organization": "강동구가족센터",
+    "location": "서울",
+    "grade": "무관/미지정",
+    "deadline": "2026-12-20",
+    "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=170492&cpage=1&rows=20&condition=&keyword=&area=&area_detail=&search_year=&search_month=&search_recruit_stat=02",
+    "is_closed": false,
+    "created_at": "2026-12-10",
     "status": "pending",
     "kboard_uid": null,
     "reviewed_at": null
