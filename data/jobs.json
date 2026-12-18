@@ -1,5 +1,35 @@
 [
   {
+    "id": "kteacher_35874",
+    "source": "국립국어원",
+    "title": "교원봉사자 구인 공고_연남글로벌빌리지센터",
+    "organization": "연남글로벌빌리지센터",
+    "location": "전국/기타",
+    "grade": "무관/미지정",
+    "deadline": "2026-12-31",
+    "url": "https://kteacher.korean.go.kr/certif/jobsearch/35874",
+    "is_closed": false,
+    "created_at": "2026-12-17",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "kteacher_35873",
+    "source": "국립국어원",
+    "title": "2027년도 대전동구통합가족센터 한국어교육 강사 모집 공고",
+    "organization": "대전동구통합가족센터",
+    "location": "충남/대전/세종",
+    "grade": "무관/미지정",
+    "deadline": "2026-12-19",
+    "url": "https://kteacher.korean.go.kr/certif/jobsearch/35873",
+    "is_closed": false,
+    "created_at": "2026-12-17",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
     "id": "kteacher_35868",
     "source": "국립국어원",
     "title": "재한몽골학교 한국어 강사 채용",
@@ -160,21 +190,6 @@
     "url": "https://kteacher.korean.go.kr/certif/jobsearch/35612",
     "is_closed": false,
     "created_at": "2026-12-02",
-    "status": "pending",
-    "kboard_uid": null,
-    "reviewed_at": null
-  },
-  {
-    "id": "kteacher_35609",
-    "source": "국립국어원",
-    "title": "2027년도 계양구가족센터 한국어교육 강사 채용 공고",
-    "organization": "계양구가족센터",
-    "location": "인천",
-    "grade": "무관/미지정",
-    "deadline": "2026-12-17",
-    "url": "https://kteacher.korean.go.kr/certif/jobsearch/35609",
-    "is_closed": false,
-    "created_at": "2026-12-01",
     "status": "pending",
     "kboard_uid": null,
     "reviewed_at": null
@@ -735,6 +750,21 @@
     "reviewed_at": null
   },
   {
+    "id": "danuri_170549",
+    "source": "다누리",
+    "title": "[제2026-032호]시흥시가족센터 한국어강사 채용 공고([제2026-029호]에 대한 수정 재공고)",
+    "organization": "시흥시가족센터",
+    "location": "경기",
+    "grade": "무관/미지정",
+    "deadline": "2026-12-27",
+    "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=170549&cpage=1&rows=10&condition=&keyword=한국어&area=&area_detail=&search_year=&search_month=&search_recruit_stat=",
+    "is_closed": false,
+    "created_at": "2026-12-17",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
     "id": "danuri_170499",
     "source": "다누리",
     "title": "[제2026-029호]시흥시가족센터 한국어강사 채용 공고",
@@ -880,6 +910,21 @@
     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55820794",
     "is_closed": false,
     "created_at": "2026-12-11",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "kteacher_35609",
+    "source": "국립국어원",
+    "title": "2027년도 계양구가족센터 한국어교육 강사 채용 공고",
+    "organization": "계양구가족센터",
+    "location": "인천",
+    "grade": "무관/미지정",
+    "deadline": "2026-12-17",
+    "url": "https://kteacher.korean.go.kr/certif/jobsearch/35609",
+    "is_closed": false,
+    "created_at": "2026-12-01",
     "status": "pending",
     "kboard_uid": null,
     "reviewed_at": null
