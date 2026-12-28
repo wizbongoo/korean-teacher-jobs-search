@@ -165,21 +165,6 @@
     "reviewed_at": null
   },
   {
-    "id": "kteacher_35855",
-    "source": "국립국어원",
-    "title": "2027년 김포시가족센터 전문인력 모집공고",
-    "organization": "김포시가족센터",
-    "location": "경기",
-    "grade": "무관/미지정",
-    "deadline": "2026-12-27",
-    "url": "https://kteacher.korean.go.kr/certif/jobsearch/35855",
-    "is_closed": false,
-    "created_at": "2026-12-16",
-    "status": "pending",
-    "kboard_uid": null,
-    "reviewed_at": null
-  },
-  {
     "id": "kteacher_35786",
     "source": "국립국어원",
     "title": "APIS 한국어과 교원 채용 공고",
@@ -795,21 +780,6 @@
     "reviewed_at": null
   },
   {
-    "id": "danuri_170549",
-    "source": "다누리",
-    "title": "[제2026-032호]시흥시가족센터 한국어강사 채용 공고([제2026-029호]에 대한 수정 재공고)",
-    "organization": "시흥시가족센터",
-    "location": "경기",
-    "grade": "무관/미지정",
-    "deadline": "2026-12-27",
-    "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=170549&cpage=1&rows=10&condition=&keyword=한국어&area=&area_detail=&search_year=&search_month=&search_recruit_stat=",
-    "is_closed": false,
-    "created_at": "2026-12-17",
-    "status": "pending",
-    "kboard_uid": null,
-    "reviewed_at": null
-  },
-  {
     "id": "danuri_170626",
     "source": "다누리",
     "title": "2027년 하남시가족센터 언어발달지원사업 언어발달지도사 모집",
@@ -870,6 +840,36 @@
     "reviewed_at": null
   },
   {
+    "id": "worknet_55935889",
+    "source": "워크넷",
+    "title": "2027년 용인시외국인복지센터한국어교육강사모집 공고",
+    "organization": "용인시외국인복지센터",
+    "location": "경기",
+    "grade": "무관/미지정",
+    "deadline": "2027-01-10",
+    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55935889",
+    "is_closed": false,
+    "created_at": "2026-12-27",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "worknet_443126003555",
+    "source": "워크넷",
+    "title": "2027년 안양시 가족센터한국어보조강사채용",
+    "organization": "안양시 가족센터",
+    "location": "경기",
+    "grade": "무관/미지정",
+    "deadline": "2027-01-08",
+    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=443126003555",
+    "is_closed": false,
+    "created_at": "2026-12-24",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
     "id": "worknet_KJ22202612160001",
     "source": "워크넷",
     "title": "[왜관일반산업단지 관리공단-한국어교육강사채용]",
@@ -925,6 +925,36 @@
     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55820794",
     "is_closed": false,
     "created_at": "2026-12-11",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "kteacher_35855",
+    "source": "국립국어원",
+    "title": "2027년 김포시가족센터 전문인력 모집공고",
+    "organization": "김포시가족센터",
+    "location": "경기",
+    "grade": "무관/미지정",
+    "deadline": "2026-12-27",
+    "url": "https://kteacher.korean.go.kr/certif/jobsearch/35855",
+    "is_closed": false,
+    "created_at": "2026-12-16",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "danuri_170549",
+    "source": "다누리",
+    "title": "[제2026-032호]시흥시가족센터 한국어강사 채용 공고([제2026-029호]에 대한 수정 재공고)",
+    "organization": "시흥시가족센터",
+    "location": "경기",
+    "grade": "무관/미지정",
+    "deadline": "2026-12-27",
+    "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=170549&cpage=1&rows=10&condition=&keyword=한국어&area=&area_detail=&search_year=&search_month=&search_recruit_stat=",
+    "is_closed": false,
+    "created_at": "2026-12-17",
     "status": "pending",
     "kboard_uid": null,
     "reviewed_at": null
