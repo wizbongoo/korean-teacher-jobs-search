@@ -720,6 +720,21 @@
     "reviewed_at": null
   },
   {
+    "id": "danuri_170719",
+    "source": "다누리",
+    "title": "[채용공고]부산진구다문화가족지원센터 역량강화지원(한국어강사) 채용 공고",
+    "organization": "부산진구다문화가족지원센터",
+    "location": "경남/부산/울산",
+    "grade": "무관/미지정",
+    "deadline": "2027-01-15",
+    "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=170719&cpage=1&rows=10&condition=&keyword=한국어&area=&area_detail=&search_year=&search_month=&search_recruit_stat=",
+    "is_closed": false,
+    "created_at": "2026-12-30",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
     "id": "danuri_170570",
     "source": "다누리",
     "title": "2027년 용산구가족센터 한국어교육 강사 채용 공고",
@@ -745,6 +760,21 @@
     "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=170569&cpage=1&rows=10&condition=&keyword=한국어&area=&area_detail=&search_year=&search_month=&search_recruit_stat=",
     "is_closed": false,
     "created_at": "2026-12-18",
+    "status": "pending",
+    "kboard_uid": null,
+    "reviewed_at": null
+  },
+  {
+    "id": "danuri_170718",
+    "source": "다누리",
+    "title": "[채용공고]부산진구다문화가족지원센터 이중언어 학습지원 이중언어강사(베트남어, 중국어, 일본어)채용",
+    "organization": "부산진구다문화가족지원센터",
+    "location": "해외",
+    "grade": "무관/미지정",
+    "deadline": "2027-01-15",
+    "url": "https://www.liveinkorea.kr/web/lay1/bbs/S1T10C29/A/6/view.do?article_seq=170718&cpage=1&rows=20&condition=&keyword=&area=&area_detail=&search_year=&search_month=&search_recruit_stat=02",
+    "is_closed": false,
+    "created_at": "2026-12-30",
     "status": "pending",
     "kboard_uid": null,
     "reviewed_at": null
